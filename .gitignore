@@ -1,0 +1,4 @@
+# Keep raw source photo local unless you want it in your public profile repo
+FACE.jpg
+__pycache__/
+*.pyc
